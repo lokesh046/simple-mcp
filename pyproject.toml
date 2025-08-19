@@ -1,0 +1,13 @@
+[project]
+name = "mcplangchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-google-genai>=2.1.9",
+    "langchain-groq>=0.3.7",
+    "langchain-mcp-adapters>=0.1.9",
+    "langgraph>=0.6.5",
+    "mcp>=1.13.0",
+]
